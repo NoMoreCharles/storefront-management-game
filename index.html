@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Little Corner — Shop Day</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">✳</span> Little Corner</div>
+    <div class="topbar-actions"><div class="day-chip" id="day-label">DAY 1 · PRACTICE</div><button class="reset-button" id="reset-game" type="button">New game</button></div>
+  </header>
+  <main>
+    <section class="intro">
+      <div class="eyebrow">A tiny shop, a big decision</div>
+      <h1>Make today count.</h1>
+      <p>Pick a few things for your storefront, then see if you can make a sale.</p>
+    </section>
+    <div class="layout">
+      <section class="card" aria-labelledby="setup-title">
+        <div class="card-head">
+          <div><h2 id="setup-title">Set up your storefront</h2><div class="sub">Choose up to 3 items to put out today.</div></div>
+          <div class="balance"><small>Cash on hand</small><strong id="cash">$100</strong></div>
+        </div>
+        <div class="item-list" id="item-list"></div>
+        <div class="setup-foot" id="setup-foot">
+          <div class="cost-row"><span>Cost to put these out</span><strong id="total-cost">$0</strong></div>
+          <button class="primary" id="open-shop" disabled>Put items out</button>
+          <p class="notice" id="setup-notice" aria-live="polite"></p>
+        </div>
+        <div class="result hidden" id="result" aria-live="polite"></div>
+      </section>
+      <section class="card" aria-labelledby="customer-heading">
+        <div class="shop-scene"><div class="awning">LITTLE CORNER</div><div class="window" id="window">Your shelf is waiting</div><div class="counter"></div></div>
+        <div class="customer" id="customer-panel">
+          <div class="day-clock"><span>TIME LEFT</span><strong id="timer">01:00</strong></div><div class="customer-title"><div class="avatar" id="avatar">🧑‍🦱</div><div><strong id="customer-heading">A customer is nearby</strong><span id="customer-sub">Open the shop to see who stops by.</span></div></div>
+          <div class="quote" id="quote">Your first customer is just around the corner.</div>
+          <div class="offer"><span id="offer-label">Their offer</span><strong id="offer-price">—</strong></div>
+          <div class="actions"><button class="primary" id="accept" disabled>Accept offer</button><button class="secondary" id="move-on" disabled>Move on</button></div><div class="counter-row"><label for="counter-price">Your counter</label><div class="counter-controls"><input id="counter-price" type="number" min="1" inputmode="numeric" aria-label="Your counteroffer"><button class="secondary" id="counter" disabled>Make offer</button></div></div>
+          <p class="status" id="status" aria-live="polite"></p>
+        </div>
+        <div class="day-results hidden" id="day-results" aria-live="polite"></div>
+      </section>
+    </div>
+    <p class="footer-note">Every item costs money to put out. Choose carefully, then make the sale.</p>
+  </main>
+  <script src="script.js" defer></script>
+</body>
+</html>
+
+
+
+
